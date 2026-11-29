@@ -22,7 +22,7 @@ pre-first-unlock, or launchd contexts.
 Verified on a physical Apple silicon Mac on 2026-08-11:
 
 ```text
-macOS:    26.6.1 (25G76)
+macOS:    26.6.1
 OpenSSH:  10.3p1
 provider: /usr/lib/ssh-keychain.dylib, Apple-anchored signature verified
 params:   -k p-256-ne -t none
@@ -63,7 +63,7 @@ Verified on physical Touch ID hardware:
 ```text
 model:     MacBook Air (MacBookAir10,1)
 chip:      Apple M1
-macOS:     26.6.1 (25G76)
+macOS:     26.6.1
 OpenSSH:   OpenSSH_10.3p1, LibreSSL 3.3.6
 provider:  /usr/lib/ssh-keychain.dylib, Apple-anchored signature verified
 source:    v0.1.4-1-gcb5247f
@@ -261,7 +261,7 @@ is recorded in README.md and docs/THREAT_MODEL.md.
 Observed, not yet explained:
 
 ```text
-host:       host-A (Mac16,9, Apple M4 Max), macOS 26.6.1 (25G76)
+host:       host-A (Mac16,9, Apple M4 Max), macOS 26.6.1
 control:    host-B (Mac13,2, Apple M1 Ultra), macOS 26.6.2
 OpenSSH:    OpenSSH_10.3p1 on both
 params:     -k p-256-ne -t none --allow-unattended-signing
